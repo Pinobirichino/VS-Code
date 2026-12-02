@@ -3,11 +3,10 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
-    font-family: Arial, sans-serif;
-    background-color: #bfe4ff; /* Sfondo azzurro */
-    color: #0a192f;            /* Scritte blu scuro notte */
+    font-family: Montserrat;
+    background-color: #93f8ff; 
+    color: #00295f;            
     min-height: 100vh;
 
     /* Divisione della finestra in 3 parti */
@@ -15,50 +14,44 @@ body {
     grid-template-columns: 230px 1fr;
     grid-template-rows: auto 1fr;
     grid-template-areas:
-        "header  content"
+        "header  header"
         "sidebar content";
 }
-
 /* 1. TITOLO IN CIMA A SINISTRA */
 .site-header {
     grid-area: header;
-    padding: 25px;
+    padding: 35px;
+    text-align: center;
     border-bottom: 2px solid #0a192f; /* Riga sotto il titolo */
     border-right: 2px solid #0a192f;  /* Riga verticale a destra */
 }
-
 .main-title {
-    font-size: 2rem;
+    font-size: 4rem;
     color: #0a192f;
 }
-
 /* 2. MENU A SINISTRA */
 .sidebar {
     grid-area: sidebar;
     padding: 25px;
     border-right: 2px solid #0a192f;  /* Riga verticale che separa dal contenuto */
 }
-
 .sidebar ul {
     list-style: none;
 }
-
 .sidebar li {
     margin-bottom: 15px;
 }
-
 .sidebar a {
     text-decoration: none;
     color: #0a192f;
     font-size: 1.1rem;
     font-weight: bold;
 }
-
 .sidebar a:hover {
     text-decoration: underline;
 }
-
 /* 3. CONTENUTO AL CENTRO */
-.main-content {
+.header-content {
     grid-area: content;
-    padding: 40px;}
+    padding: 40px;
+}
