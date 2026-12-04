@@ -8,24 +8,23 @@
     <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
 <body>
 
-    <!-- Parte 1: Titolo in cima -->
     <div class="site-header">
         <h1 class="main-title">WarmUP</h1>
     </div>
 
-    <!-- Parte 2: Menu a sinistra -->
-    <div class="sidebar">
+    <div class="sidebar"> 
         <ul>
-            <li><a href="#sport">Sport</a></li>
-            <li><a href="#trova-sport">Trova il tuo sport</a></li>
-            <li><a href="#scopo">Scopo del progetto</a></li>
+            <li><a href="{{url_for('sport')}}">Sport</a></li>
+            <li><a href="{{url_for('Trova_il_mio_sport')}}">Trova il tuo sport</a></li>
+            <li><a href="{{url_for('Scopo_del_progetto')}}">Scopo del progetto</a></li>
         </ul>
     </div> 
 
-    <!-- Parte 3: Contenuto al centro -->
     <div class="main-content">
-        <img src="immaginesfondohome.jpg" alt="Immagine Sfondo">
+        <img src="{{url_for('static', filename='immagine_sfondo_home.jpg')}}" alt="Immagine Sfondo">
     </div>
+
+    {%block contenuto%}{%endblock%}
 
 
 </body>

@@ -3,22 +3,21 @@ app=Flask(__name__)
 
 @app.route("/")
 def home():
-    return render_template("Progetto_html.html")
+    return render_template("Progetto.html")
 
-
-@app.route("/Sport")
-def Sport():
+@app.route("/sport")
+def sport():
     return render_template("Sport.html")
 
 
-@app.route("/Trova-il-mio-sport")
+@app.route("/Trova_il_mio_sport")
 def Trova_il_mio_sport():
-    return render_template("Trovailtuosport.html")
+    return render_template("Trova_il_mio_sport.html")
 
 
-@app.route("/Scopo-del-progetto")
+@app.route("/Scopo_del_progetto")
 def Scopo_del_progetto():
-    return render_template("Scopodelprogetto.html")
+    return render_template("Scopo_del_progetto.html")
 
 if __name__ == "__main__":
     app.run(debug=True)

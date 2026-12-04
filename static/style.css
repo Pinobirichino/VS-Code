@@ -9,7 +9,7 @@ body {
     color: #00295f;            
     min-height: 100vh;
 
-    /* Divisione della finestra in 3 parti */
+   
     display: grid;
     grid-template-columns: 230px 1fr;
     grid-template-rows: auto 1fr;
@@ -17,23 +17,22 @@ body {
         "header  header"
         "sidebar content";
 }
-/* 1. TITOLO IN CIMA A SINISTRA */
+
 .site-header {
     grid-area: header;
     padding: 35px;
     text-align: center;
-    border-bottom: 2px solid #0a192f; /* Riga sotto il titolo */
-    border-right: 2px solid #0a192f;  /* Riga verticale a destra */
+    border-bottom: 2px solid #0a192f; 
 }
 .main-title {
     font-size: 4rem;
     color: #0a192f;
 }
-/* 2. MENU A SINISTRA */
+
 .sidebar {
     grid-area: sidebar;
     padding: 25px;
-    border-right: 2px solid #0a192f;  /* Riga verticale che separa dal contenuto */
+    border-right: 2px solid #0a192f;  
 }
 .sidebar ul {
     list-style: none;
@@ -50,7 +49,7 @@ body {
 .sidebar a:hover {
     text-decoration: underline;
 }
-/* 3. CONTENUTO AL CENTRO */
+
 .header-content {
     grid-area: content;
     padding: 40px;
